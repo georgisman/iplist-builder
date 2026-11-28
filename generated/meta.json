@@ -2,7 +2,7 @@
   "all": {
     "cidr": 735,
     "domains": 420,
-    "ipv4": 754,
+    "ipv4": 753,
     "unresolved": 39
   },
   "generator": "scripts/generate.py",
@@ -116,11 +116,11 @@
       "unresolved": 5
     },
     {
-      "cidr": 52,
+      "cidr": 51,
       "description": "Gaming services and gaming-related resources",
       "domains": 24,
       "id": "games",
-      "ipv4": 56,
+      "ipv4": 55,
       "title": "Games",
       "unresolved": 5
     },
@@ -134,7 +134,7 @@
       "unresolved": 1
     },
     {
-      "cidr": 21,
+      "cidr": 22,
       "description": "Finance, crypto, exchangers and payment services",
       "domains": 10,
       "id": "finance",
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-11-28T05:44:45+00:00"
+  "updated_at": "2026-11-28T19:24:25+00:00"
 }
