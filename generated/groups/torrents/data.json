@@ -49,7 +49,8 @@
     "172.67.198.110/32",
     "172.67.206.19/32",
     "172.67.210.40/32",
-    "185.195.236.97/32",
+    "176.97.124.219/32",
+    "185.195.236.20/32",
     "193.46.255.26/32",
     "193.46.255.29/32"
   ],
@@ -133,7 +134,8 @@
     "172.67.198.110",
     "172.67.206.19",
     "172.67.210.40",
-    "185.195.236.97",
+    "176.97.124.219",
+    "185.195.236.20",
     "193.46.255.26",
     "193.46.255.29",
     "37.221.67.160",
@@ -150,6 +152,9 @@
       "104.21.40.193",
       "172.67.188.67"
     ],
+    "audiobookbay.lu": [
+      "176.97.124.219"
+    ],
     "booktracker.org": [
       "45.137.66.127"
     ],
@@ -158,7 +163,7 @@
       "172.67.134.234"
     ],
     "btdig.com": [
-      "185.195.236.97"
+      "185.195.236.20"
     ],
     "cdnbunny.org": [
       "89.125.255.8"
@@ -261,17 +266,16 @@
   },
   "ipv6": [],
   "stats": {
-    "cidr": 52,
+    "cidr": 53,
     "domains": 34,
-    "ipv4": 52,
-    "unresolved": 4
+    "ipv4": 53,
+    "unresolved": 3
   },
   "title": "Torrents",
   "unresolved": {
-    "audiobookbay.lu": "NXDOMAIN: The DNS query name does not exist: audiobookbay.lu.; fallback gaierror: [Errno -2] Name or service not known",
     "cnd2exp.online": "NXDOMAIN: The DNS query name does not exist: cnd2exp.online.; fallback gaierror: [Errno -2] Name or service not known",
     "rutracker.cc": "NoAnswer: The DNS response does not contain an answer to the question: rutracker.cc. IN A; fallback gaierror: [Errno -5] No address associated with hostname",
     "torrentgalaxy.to": "NXDOMAIN: The DNS query name does not exist: torrentgalaxy.to.; fallback gaierror: [Errno -2] Name or service not known"
   },
-  "updated_at": "2026-12-02T09:53:08+00:00"
+  "updated_at": "2026-12-03T14:15:35+00:00"
 }
