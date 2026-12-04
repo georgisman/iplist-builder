@@ -1,8 +1,8 @@
 {
   "all": {
-    "cidr": 728,
+    "cidr": 696,
     "domains": 420,
-    "ipv4": 743,
+    "ipv4": 721,
     "unresolved": 40
   },
   "generator": "scripts/generate.py",
@@ -75,43 +75,43 @@
       "description": "AI assistants, model providers and AI tooling",
       "domains": 34,
       "id": "ai",
-      "ipv4": 52,
+      "ipv4": 51,
       "title": "AI services",
       "unresolved": 2
     },
     {
-      "cidr": 12,
+      "cidr": 11,
       "description": "Notion app, sites and static resources",
       "domains": 6,
       "id": "notion",
-      "ipv4": 14,
+      "ipv4": 13,
       "title": "Notion",
       "unresolved": 1
     },
     {
-      "cidr": 14,
+      "cidr": 11,
       "description": "Selected Google endpoints",
       "domains": 4,
       "id": "google",
-      "ipv4": 16,
+      "ipv4": 11,
       "title": "Google selected services",
       "unresolved": 0
     },
     {
-      "cidr": 76,
+      "cidr": 73,
       "description": "Developer tools and technical documentation. GitHub-related domains are intentionally not invented.",
       "domains": 42,
       "id": "dev",
-      "ipv4": 76,
+      "ipv4": 75,
       "title": "Developer tools",
       "unresolved": 1
     },
     {
-      "cidr": 85,
+      "cidr": 83,
       "description": "Streaming, audio, video and sports resources",
       "domains": 43,
       "id": "media",
-      "ipv4": 87,
+      "ipv4": 85,
       "title": "Media / streaming / sports",
       "unresolved": 5
     },
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-03T14:15:35+00:00"
+  "updated_at": "2026-12-04T12:19:29+00:00"
 }
