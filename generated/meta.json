@@ -1,8 +1,8 @@
 {
   "all": {
-    "cidr": 734,
+    "cidr": 739,
     "domains": 420,
-    "ipv4": 752,
+    "ipv4": 758,
     "unresolved": 40
   },
   "generator": "scripts/generate.py",
@@ -116,11 +116,11 @@
       "unresolved": 5
     },
     {
-      "cidr": 51,
+      "cidr": 56,
       "description": "Gaming services and gaming-related resources",
       "domains": 24,
       "id": "games",
-      "ipv4": 55,
+      "ipv4": 61,
       "title": "Games",
       "unresolved": 5
     },
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-05T19:43:27+00:00"
+  "updated_at": "2026-12-06T05:07:18+00:00"
 }
