@@ -1,8 +1,8 @@
 {
   "all": {
-    "cidr": 706,
+    "cidr": 707,
     "domains": 420,
-    "ipv4": 730,
+    "ipv4": 732,
     "unresolved": 39
   },
   "generator": "scripts/generate.py",
@@ -89,34 +89,34 @@
       "unresolved": 1
     },
     {
-      "cidr": 11,
+      "cidr": 14,
       "description": "Selected Google endpoints",
       "domains": 4,
       "id": "google",
-      "ipv4": 11,
+      "ipv4": 16,
       "title": "Google selected services",
       "unresolved": 0
     },
     {
-      "cidr": 74,
+      "cidr": 77,
       "description": "Developer tools and technical documentation. GitHub-related domains are intentionally not invented.",
       "domains": 42,
       "id": "dev",
-      "ipv4": 76,
+      "ipv4": 80,
       "title": "Developer tools",
       "unresolved": 1
     },
     {
-      "cidr": 85,
+      "cidr": 82,
       "description": "Streaming, audio, video and sports resources",
       "domains": 43,
       "id": "media",
-      "ipv4": 86,
+      "ipv4": 85,
       "title": "Media / streaming / sports",
       "unresolved": 5
     },
     {
-      "cidr": 50,
+      "cidr": 51,
       "description": "Gaming services and gaming-related resources",
       "domains": 24,
       "id": "games",
@@ -152,16 +152,16 @@
       "unresolved": 0
     },
     {
-      "cidr": 40,
+      "cidr": 39,
       "description": "Education, medical reference, science and books",
       "domains": 19,
       "id": "education-science",
-      "ipv4": 40,
+      "ipv4": 39,
       "title": "Education / science / books",
       "unresolved": 1
     },
     {
-      "cidr": 66,
+      "cidr": 67,
       "description": "Social platforms, creator resources, image resources and map/news resources",
       "domains": 29,
       "id": "social-content",
@@ -179,7 +179,7 @@
       "unresolved": 1
     },
     {
-      "cidr": 114,
+      "cidr": 115,
       "description": "Commercial software, SaaS and vendor domains",
       "domains": 58,
       "id": "software-companies",
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-11T05:03:42+00:00"
+  "updated_at": "2026-12-12T04:54:05+00:00"
 }
