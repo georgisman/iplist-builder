@@ -1,8 +1,8 @@
 {
   "all": {
-    "cidr": 707,
+    "cidr": 736,
     "domains": 420,
-    "ipv4": 732,
+    "ipv4": 755,
     "unresolved": 39
   },
   "generator": "scripts/generate.py",
@@ -71,7 +71,7 @@
       "unresolved": 14
     },
     {
-      "cidr": 51,
+      "cidr": 50,
       "description": "AI assistants, model providers and AI tooling",
       "domains": 34,
       "id": "ai",
@@ -89,29 +89,29 @@
       "unresolved": 1
     },
     {
-      "cidr": 14,
+      "cidr": 20,
       "description": "Selected Google endpoints",
       "domains": 4,
       "id": "google",
-      "ipv4": 16,
+      "ipv4": 26,
       "title": "Google selected services",
       "unresolved": 0
     },
     {
-      "cidr": 77,
+      "cidr": 76,
       "description": "Developer tools and technical documentation. GitHub-related domains are intentionally not invented.",
       "domains": 42,
       "id": "dev",
-      "ipv4": 80,
+      "ipv4": 76,
       "title": "Developer tools",
       "unresolved": 1
     },
     {
-      "cidr": 82,
+      "cidr": 84,
       "description": "Streaming, audio, video and sports resources",
       "domains": 43,
       "id": "media",
-      "ipv4": 85,
+      "ipv4": 87,
       "title": "Media / streaming / sports",
       "unresolved": 5
     },
@@ -152,11 +152,11 @@
       "unresolved": 0
     },
     {
-      "cidr": 39,
+      "cidr": 40,
       "description": "Education, medical reference, science and books",
       "domains": 19,
       "id": "education-science",
-      "ipv4": 39,
+      "ipv4": 40,
       "title": "Education / science / books",
       "unresolved": 1
     },
@@ -179,7 +179,7 @@
       "unresolved": 1
     },
     {
-      "cidr": 115,
+      "cidr": 114,
       "description": "Commercial software, SaaS and vendor domains",
       "domains": 58,
       "id": "software-companies",
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-12T04:54:05+00:00"
+  "updated_at": "2026-12-13T03:38:41+00:00"
 }
