@@ -2,7 +2,7 @@
   "all": {
     "cidr": 736,
     "domains": 420,
-    "ipv4": 755,
+    "ipv4": 754,
     "unresolved": 39
   },
   "generator": "scripts/generate.py",
@@ -179,7 +179,7 @@
       "unresolved": 1
     },
     {
-      "cidr": 114,
+      "cidr": 115,
       "description": "Commercial software, SaaS and vendor domains",
       "domains": 58,
       "id": "software-companies",
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-13T03:38:41+00:00"
+  "updated_at": "2026-12-14T03:00:02+00:00"
 }
