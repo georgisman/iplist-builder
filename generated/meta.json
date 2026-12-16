@@ -1,8 +1,8 @@
 {
   "all": {
-    "cidr": 713,
+    "cidr": 704,
     "domains": 420,
-    "ipv4": 735,
+    "ipv4": 729,
     "unresolved": 39
   },
   "generator": "scripts/generate.py",
@@ -71,11 +71,11 @@
       "unresolved": 14
     },
     {
-      "cidr": 51,
+      "cidr": 52,
       "description": "AI assistants, model providers and AI tooling",
       "domains": 34,
       "id": "ai",
-      "ipv4": 51,
+      "ipv4": 52,
       "title": "AI services",
       "unresolved": 2
     },
@@ -89,20 +89,20 @@
       "unresolved": 1
     },
     {
-      "cidr": 10,
+      "cidr": 14,
       "description": "Selected Google endpoints",
       "domains": 4,
       "id": "google",
-      "ipv4": 10,
+      "ipv4": 16,
       "title": "Google selected services",
       "unresolved": 0
     },
     {
-      "cidr": 76,
+      "cidr": 73,
       "description": "Developer tools and technical documentation. GitHub-related domains are intentionally not invented.",
       "domains": 42,
       "id": "dev",
-      "ipv4": 76,
+      "ipv4": 75,
       "title": "Developer tools",
       "unresolved": 1
     },
@@ -111,7 +111,7 @@
       "description": "Streaming, audio, video and sports resources",
       "domains": 43,
       "id": "media",
-      "ipv4": 87,
+      "ipv4": 85,
       "title": "Media / streaming / sports",
       "unresolved": 5
     },
@@ -152,11 +152,11 @@
       "unresolved": 0
     },
     {
-      "cidr": 40,
+      "cidr": 41,
       "description": "Education, medical reference, science and books",
       "domains": 19,
       "id": "education-science",
-      "ipv4": 40,
+      "ipv4": 41,
       "title": "Education / science / books",
       "unresolved": 1
     },
@@ -179,11 +179,11 @@
       "unresolved": 1
     },
     {
-      "cidr": 114,
+      "cidr": 113,
       "description": "Commercial software, SaaS and vendor domains",
       "domains": 58,
       "id": "software-companies",
-      "ipv4": 114,
+      "ipv4": 113,
       "title": "Software companies",
       "unresolved": 1
     },
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-15T09:14:59+00:00"
+  "updated_at": "2026-12-16T05:27:01+00:00"
 }
