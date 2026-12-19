@@ -1,9 +1,9 @@
 {
   "all": {
-    "cidr": 699,
+    "cidr": 701,
     "domains": 420,
-    "ipv4": 729,
-    "unresolved": 39
+    "ipv4": 727,
+    "unresolved": 40
   },
   "generator": "scripts/generate.py",
   "groups": [
@@ -44,13 +44,13 @@
       "unresolved": 1
     },
     {
-      "cidr": 52,
+      "cidr": 50,
       "description": "Torrent trackers and torrent-related resources",
       "domains": 34,
       "id": "torrents",
-      "ipv4": 52,
+      "ipv4": 50,
       "title": "Torrents",
-      "unresolved": 3
+      "unresolved": 4
     },
     {
       "cidr": 44,
@@ -71,11 +71,11 @@
       "unresolved": 14
     },
     {
-      "cidr": 51,
+      "cidr": 52,
       "description": "AI assistants, model providers and AI tooling",
       "domains": 34,
       "id": "ai",
-      "ipv4": 51,
+      "ipv4": 52,
       "title": "AI services",
       "unresolved": 2
     },
@@ -89,34 +89,34 @@
       "unresolved": 1
     },
     {
-      "cidr": 16,
+      "cidr": 11,
       "description": "Selected Google endpoints",
       "domains": 4,
       "id": "google",
-      "ipv4": 20,
+      "ipv4": 11,
       "title": "Google selected services",
       "unresolved": 0
     },
     {
-      "cidr": 73,
+      "cidr": 74,
       "description": "Developer tools and technical documentation. GitHub-related domains are intentionally not invented.",
       "domains": 42,
       "id": "dev",
-      "ipv4": 75,
+      "ipv4": 76,
       "title": "Developer tools",
       "unresolved": 1
     },
     {
-      "cidr": 81,
+      "cidr": 86,
       "description": "Streaming, audio, video and sports resources",
       "domains": 43,
       "id": "media",
-      "ipv4": 84,
+      "ipv4": 87,
       "title": "Media / streaming / sports",
       "unresolved": 5
     },
     {
-      "cidr": 50,
+      "cidr": 49,
       "description": "Gaming services and gaming-related resources",
       "domains": 24,
       "id": "games",
@@ -161,7 +161,7 @@
       "unresolved": 1
     },
     {
-      "cidr": 67,
+      "cidr": 66,
       "description": "Social platforms, creator resources, image resources and map/news resources",
       "domains": 29,
       "id": "social-content",
@@ -179,7 +179,7 @@
       "unresolved": 1
     },
     {
-      "cidr": 113,
+      "cidr": 112,
       "description": "Commercial software, SaaS and vendor domains",
       "domains": 58,
       "id": "software-companies",
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-18T17:12:07+00:00"
+  "updated_at": "2026-12-19T03:22:52+00:00"
 }
