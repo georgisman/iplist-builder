@@ -1,9 +1,9 @@
 {
   "all": {
-    "cidr": 701,
+    "cidr": 689,
     "domains": 420,
-    "ipv4": 727,
-    "unresolved": 40
+    "ipv4": 717,
+    "unresolved": 39
   },
   "generator": "scripts/generate.py",
   "groups": [
@@ -44,13 +44,13 @@
       "unresolved": 1
     },
     {
-      "cidr": 50,
+      "cidr": 52,
       "description": "Torrent trackers and torrent-related resources",
       "domains": 34,
       "id": "torrents",
-      "ipv4": 50,
+      "ipv4": 52,
       "title": "Torrents",
-      "unresolved": 4
+      "unresolved": 3
     },
     {
       "cidr": 44,
@@ -71,34 +71,34 @@
       "unresolved": 14
     },
     {
-      "cidr": 52,
+      "cidr": 51,
       "description": "AI assistants, model providers and AI tooling",
       "domains": 34,
       "id": "ai",
-      "ipv4": 52,
+      "ipv4": 51,
       "title": "AI services",
       "unresolved": 2
     },
     {
-      "cidr": 12,
+      "cidr": 11,
       "description": "Notion app, sites and static resources",
       "domains": 6,
       "id": "notion",
-      "ipv4": 14,
+      "ipv4": 13,
       "title": "Notion",
       "unresolved": 1
     },
     {
-      "cidr": 11,
+      "cidr": 14,
       "description": "Selected Google endpoints",
       "domains": 4,
       "id": "google",
-      "ipv4": 11,
+      "ipv4": 16,
       "title": "Google selected services",
       "unresolved": 0
     },
     {
-      "cidr": 74,
+      "cidr": 73,
       "description": "Developer tools and technical documentation. GitHub-related domains are intentionally not invented.",
       "domains": 42,
       "id": "dev",
@@ -107,16 +107,16 @@
       "unresolved": 1
     },
     {
-      "cidr": 86,
+      "cidr": 82,
       "description": "Streaming, audio, video and sports resources",
       "domains": 43,
       "id": "media",
-      "ipv4": 87,
+      "ipv4": 84,
       "title": "Media / streaming / sports",
       "unresolved": 5
     },
     {
-      "cidr": 49,
+      "cidr": 50,
       "description": "Gaming services and gaming-related resources",
       "domains": 24,
       "id": "games",
@@ -152,16 +152,16 @@
       "unresolved": 0
     },
     {
-      "cidr": 41,
+      "cidr": 40,
       "description": "Education, medical reference, science and books",
       "domains": 19,
       "id": "education-science",
-      "ipv4": 41,
+      "ipv4": 40,
       "title": "Education / science / books",
       "unresolved": 1
     },
     {
-      "cidr": 66,
+      "cidr": 67,
       "description": "Social platforms, creator resources, image resources and map/news resources",
       "domains": 29,
       "id": "social-content",
@@ -179,11 +179,11 @@
       "unresolved": 1
     },
     {
-      "cidr": 112,
+      "cidr": 115,
       "description": "Commercial software, SaaS and vendor domains",
       "domains": 58,
       "id": "software-companies",
-      "ipv4": 113,
+      "ipv4": 115,
       "title": "Software companies",
       "unresolved": 1
     },
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-19T03:22:52+00:00"
+  "updated_at": "2026-12-19T16:20:48+00:00"
 }

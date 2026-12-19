@@ -4,7 +4,6 @@
     "5.61.56.204/32",
     "5.61.59.57/32",
     "37.221.67.160/32",
-    "45.8.125.206/32",
     "45.137.66.127/32",
     "69.164.197.149/32",
     "89.125.255.8/32",
@@ -27,6 +26,8 @@
     "104.21.89.221/32",
     "104.21.95.93/32",
     "127.0.0.1/32",
+    "157.90.33.73/32",
+    "157.90.33.74/32",
     "162.159.136.6/32",
     "162.159.137.6/32",
     "172.67.128.13/32",
@@ -48,6 +49,7 @@
     "172.67.210.40/32",
     "176.97.124.219/32",
     "185.81.128.161/32",
+    "185.195.236.97/32",
     "193.46.255.26/32",
     "193.46.255.29/32"
   ],
@@ -108,6 +110,8 @@
     "104.21.89.221",
     "104.21.95.93",
     "127.0.0.1",
+    "157.90.33.73",
+    "157.90.33.74",
     "162.159.136.6",
     "162.159.137.6",
     "172.67.128.13",
@@ -128,12 +132,12 @@
     "172.67.198.110",
     "172.67.210.40",
     "176.97.124.219",
+    "185.195.236.97",
     "185.81.128.161",
     "193.46.255.26",
     "193.46.255.29",
     "37.221.67.160",
     "45.137.66.127",
-    "45.8.125.206",
     "5.45.87.206",
     "5.61.56.204",
     "5.61.59.57",
@@ -157,7 +161,7 @@
       "172.67.134.234"
     ],
     "btdig.com": [
-      "45.8.125.206"
+      "185.195.236.97"
     ],
     "cdnbunny.org": [
       "89.125.255.8"
@@ -245,6 +249,10 @@
       "104.21.81.195",
       "172.67.163.212"
     ],
+    "slifki.biz": [
+      "157.90.33.73",
+      "157.90.33.74"
+    ],
     "thepiratebay.org": [
       "162.159.136.6",
       "162.159.137.6"
@@ -255,17 +263,16 @@
   },
   "ipv6": [],
   "stats": {
-    "cidr": 50,
+    "cidr": 52,
     "domains": 34,
-    "ipv4": 50,
-    "unresolved": 4
+    "ipv4": 52,
+    "unresolved": 3
   },
   "title": "Torrents",
   "unresolved": {
     "cnd2exp.online": "NXDOMAIN: The DNS query name does not exist: cnd2exp.online.; fallback gaierror: [Errno -2] Name or service not known",
     "rutracker.cc": "NoAnswer: The DNS response does not contain an answer to the question: rutracker.cc. IN A; fallback gaierror: [Errno -5] No address associated with hostname",
-    "slifki.biz": "LifetimeTimeout: The resolution lifetime expired after 5.203 seconds: Server Do53:127.0.0.53@53 answered The DNS operation timed out.; Server Do53:127.0.0.53@53 answered The DNS operation timed out.; fallback gaierror: [Errno -2] Name or service not known",
     "torrentgalaxy.to": "NXDOMAIN: The DNS query name does not exist: torrentgalaxy.to.; fallback gaierror: [Errno -2] Name or service not known"
   },
-  "updated_at": "2026-12-19T03:22:52+00:00"
+  "updated_at": "2026-12-19T16:20:48+00:00"
 }
