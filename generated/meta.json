@@ -1,8 +1,8 @@
 {
   "all": {
-    "cidr": 730,
+    "cidr": 719,
     "domains": 420,
-    "ipv4": 749,
+    "ipv4": 742,
     "unresolved": 39
   },
   "generator": "scripts/generate.py",
@@ -89,25 +89,25 @@
       "unresolved": 1
     },
     {
-      "cidr": 16,
+      "cidr": 11,
       "description": "Selected Google endpoints",
       "domains": 4,
       "id": "google",
-      "ipv4": 20,
+      "ipv4": 11,
       "title": "Google selected services",
       "unresolved": 0
     },
     {
-      "cidr": 76,
+      "cidr": 78,
       "description": "Developer tools and technical documentation. GitHub-related domains are intentionally not invented.",
       "domains": 42,
       "id": "dev",
-      "ipv4": 76,
+      "ipv4": 80,
       "title": "Developer tools",
       "unresolved": 1
     },
     {
-      "cidr": 84,
+      "cidr": 86,
       "description": "Streaming, audio, video and sports resources",
       "domains": 43,
       "id": "media",
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-21T20:39:05+00:00"
+  "updated_at": "2026-12-22T05:00:40+00:00"
 }
