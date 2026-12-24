@@ -1,8 +1,8 @@
 {
   "all": {
-    "cidr": 717,
+    "cidr": 716,
     "domains": 420,
-    "ipv4": 740,
+    "ipv4": 737,
     "unresolved": 39
   },
   "generator": "scripts/generate.py",
@@ -89,11 +89,11 @@
       "unresolved": 1
     },
     {
-      "cidr": 14,
+      "cidr": 11,
       "description": "Selected Google endpoints",
       "domains": 4,
       "id": "google",
-      "ipv4": 16,
+      "ipv4": 11,
       "title": "Google selected services",
       "unresolved": 0
     },
@@ -107,7 +107,7 @@
       "unresolved": 1
     },
     {
-      "cidr": 86,
+      "cidr": 83,
       "description": "Streaming, audio, video and sports resources",
       "domains": 43,
       "id": "media",
@@ -125,7 +125,7 @@
       "unresolved": 5
     },
     {
-      "cidr": 63,
+      "cidr": 64,
       "description": "Cloud providers, hosting providers and remote tooling",
       "domains": 26,
       "id": "cloud-hosting",
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-23T18:29:48+00:00"
+  "updated_at": "2026-12-24T04:23:33+00:00"
 }
