@@ -1,8 +1,8 @@
 {
   "all": {
-    "cidr": 732,
+    "cidr": 731,
     "domains": 420,
-    "ipv4": 754,
+    "ipv4": 755,
     "unresolved": 39
   },
   "generator": "scripts/generate.py",
@@ -107,7 +107,7 @@
       "unresolved": 1
     },
     {
-      "cidr": 84,
+      "cidr": 83,
       "description": "Streaming, audio, video and sports resources",
       "domains": 43,
       "id": "media",
@@ -134,11 +134,11 @@
       "unresolved": 1
     },
     {
-      "cidr": 22,
+      "cidr": 23,
       "description": "Finance, crypto, exchangers and payment services",
       "domains": 10,
       "id": "finance",
-      "ipv4": 22,
+      "ipv4": 23,
       "title": "Finance / crypto",
       "unresolved": 0
     },
@@ -198,5 +198,5 @@
     }
   ],
   "safe_mode": true,
-  "updated_at": "2026-12-25T04:01:53+00:00"
+  "updated_at": "2026-12-25T18:09:15+00:00"
 }
